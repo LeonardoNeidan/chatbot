@@ -2,21 +2,21 @@
 
 Aplicación de escritorio con interfaz gráfica que permite a múltiples usuarios autenticarse y mantener conversaciones individuales con un chatbot impulsado por IA.
 
-## 🚀 Características
+## Características
 
-- ✅ **Autenticación de usuarios**: Sistema de login y registro seguro con contraseñas encriptadas
-- ✅ **Multi-usuario**: Cada usuario tiene su propio historial de conversación aislado
-- ✅ **IA conversacional**: Integración con Groq AI para respuestas inteligentes
-- ✅ **Persistencia**: Almacenamiento de conversaciones en base de datos SQLite
-- ✅ **Interfaz moderna**: UI construida con Flet, responsive y atractiva
-- ✅ **Gestión de historial**: Capacidad de limpiar el historial de conversaciones
+- **Autenticación de usuarios**: Sistema de login y registro seguro con contraseñas encriptadas
+- **Multi-usuario**: Cada usuario tiene su propio historial de conversación aislado
+- **IA conversacional**: Integración con Groq AI para respuestas inteligentes
+- **Persistencia**: Almacenamiento de conversaciones en base de datos SQLite
+- **Interfaz moderna**: UI construida con Flet, responsive y atractiva
+- **Gestión de historial**: Capacidad de limpiar el historial de conversaciones
 
-## 📋 Requisitos Previos
+## Requisitos Previos
 
 - Python 3.8 o superior
 - Cuenta en Groq (para obtener API key): https://console.groq.com/
 
-## 🛠️ Instalación
+## Instalación
 
 1. **Clonar o descargar el proyecto**
 
@@ -35,13 +35,13 @@ Ejemplo de `.env`:
 GROQ_API_KEY=gsk_tu_api_key_aqui
 ```
 
-## ▶️ Ejecución
+## Ejecución
 
 ```bash
 python main.py
 ```
 
-## 📖 Uso
+## Uso
 
 1. **Registro**:
    - Al iniciar la aplicación, ingresa un nombre de usuario y contraseña
@@ -61,7 +61,7 @@ python main.py
    - "Limpiar Historial": Elimina todas las conversaciones del usuario actual
    - "Cerrar Sesión": Vuelve a la pantalla de login
 
-## 🏗️ Estructura del Proyecto
+## Estructura del Proyecto
 
 ```
 Proyecto/
@@ -78,31 +78,31 @@ Proyecto/
 └── .gitignore          # Archivos ignorados por git
 ```
 
-## 🗄️ Base de Datos
+## Base de Datos
 
 La aplicación crea automáticamente una base de datos SQLite (`chatbot.db`) con dos tablas:
 
 - **users**: Almacena usuarios con contraseñas encriptadas (bcrypt)
 - **conversations**: Almacena el historial de mensajes por usuario
 
-## 🔒 Seguridad
+## Seguridad
 
 - Las contraseñas se almacenan encriptadas usando bcrypt
 - Cada usuario solo puede ver sus propias conversaciones
 - El API key se mantiene en archivo `.env` (no incluido en git)
 
-## 🤖 Modelo de IA
+## Modelo de IA
 
 Por defecto, la aplicación usa el modelo `llama-3.1-70b-versatile` de Groq, que ofrece un buen balance entre velocidad y calidad de respuestas.
 
-## 📝 Notas
+## Notas
 
 - La base de datos se crea automáticamente en el primer inicio
 - Los usuarios son independientes entre sí
 - El historial permanece entre sesiones
 - La aplicación requiere conexión a internet para las respuestas del chatbot
 
-## 🐛 Solución de Problemas
+## Solución de Problemas
 
 **Error de API Key**: Verifica que hayas configurado correctamente el archivo `.env`
 

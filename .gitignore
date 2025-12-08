@@ -1,6 +1,8 @@
 # Environment files
 .env
-
+.gitignore.local
+.gitignore.global
+.gitignore
 # Database
 *.db
 *.sqlite
