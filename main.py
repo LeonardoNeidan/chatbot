@@ -1,8 +1,3 @@
-"""
-Main application entry point.
-Multi-user chatbot with Flet UI and Groq AI integration.
-"""
-
 import flet as ft
 from database import DatabaseManager
 from chatbot import ChatbotService

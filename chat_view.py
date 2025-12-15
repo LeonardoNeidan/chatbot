@@ -1,8 +1,3 @@
-"""
-Chat view for the chatbot application.
-Provides chat interface with AI chatbot.
-"""
-
 import flet as ft
 from database import DatabaseManager
 from chatbot import ChatbotService
@@ -10,7 +5,7 @@ from typing import Callable
 
 
 class ChatView:
-    """Chat interface view."""
+    
     
     def __init__(
         self,
@@ -21,17 +16,7 @@ class ChatView:
         username: str,
         on_logout: Callable
     ):
-        """
-        Initialize chat view.
-        
-        Args:
-            page: Flet page instance
-            db: DatabaseManager instance
-            chatbot: ChatbotService instance
-            user_id: Current logged-in user ID
-            username: Current logged-in username
-            on_logout: Callback function when user logs out
-        """
+       
         self.page = page
         self.db = db
         self.chatbot = chatbot
@@ -104,7 +89,7 @@ class ChatView:
             content=ft.Column(
                 controls=[
                     ft.Text(
-                        value="Tú" if is_user else "🤖 Asistente",
+                        value="Tú" if is_user else "🤖  Asistente",
                         size=12,
                         weight=ft.FontWeight.BOLD,
                         color="#64B5F6" if is_user else "#81C784",
@@ -222,7 +207,7 @@ class ChatView:
                                 f"💬 Chat - {self.username}",
                                 size=24,
                                 weight=ft.FontWeight.BOLD,
-                                color="#64B5F6",
+                                color="#002AB3",
                             ),
                             ft.Container(expand=True),
                             self.clear_button,

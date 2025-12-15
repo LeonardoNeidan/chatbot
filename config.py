@@ -1,8 +1,3 @@
-"""
-Configuration loader for the chatbot application.
-Loads environment variables from .env file.
-"""
-
 import os
 from dotenv import load_dotenv
 

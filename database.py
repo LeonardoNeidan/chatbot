@@ -1,7 +1,3 @@
-"""
-Database manager for multi-user chatbot application.
-Handles user authentication, conversation storage, and retrieval.
-"""
 
 import sqlite3
 import bcrypt

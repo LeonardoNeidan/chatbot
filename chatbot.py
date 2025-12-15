@@ -1,8 +1,3 @@
-"""
-Chatbot integration with Groq API.
-Handles conversation with AI model using conversation history.
-"""
-
 from groq import Groq
 from typing import List, Dict
 from config import Config

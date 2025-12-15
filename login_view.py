@@ -1,7 +1,3 @@
-"""
-Login view for the chatbot application.
-Provides user authentication and registration interface.
-"""
 
 import flet as ft
 from database import DatabaseManager
